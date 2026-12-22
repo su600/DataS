@@ -1,4 +1,4 @@
-﻿aiofiles==0.5.0
+aiofiles==0.5.0
 aiosqlite==0.12.0
 alabaster==0.7.12
 anaconda-client==1.7.2
@@ -48,7 +48,7 @@ dask==2.5.2
 decorator==4.4.0
 defusedxml==0.6.0
 distributed==2.5.2
-docutils==0.15.2
+docutils==0.23.1
 dominate==2.5.1
 entrypoints==0.3
 et-xmlfile==1.0.1
